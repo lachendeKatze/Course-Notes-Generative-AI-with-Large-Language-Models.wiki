@@ -25,3 +25,20 @@ Questions:
 1) What is the main objective of generative AI?
 2) What are some popular techniques or models used in generative AI?
 3) Can you provide an example of a real-world application where generative AI is utilized?
+
+**Keyword/Concept: Discriminative AI**
+
+Definition: Discriminative AI refers to a branch of artificial intelligence that focuses on classification or discrimination tasks. It involves building models that can distinguish and classify data into different predefined categories based on the learned patterns and features. Discriminative AI aims to learn the decision boundaries between different classes of data.
+
+Explanation:
+Discriminative AI models are designed to learn the relationship between input data and their corresponding labels or categories. These models focus on capturing the distinctive features that separate different classes or categories. Unlike generative models that model the underlying data distribution, discriminative models focus on learning the decision boundaries or decision functions that can accurately classify new unseen instances.
+
+For example, in image classification, discriminative AI models, such as convolutional neural networks (CNNs), are trained on labeled images to accurately classify them into predefined categories, such as identifying whether an image contains a cat or a dog. In sentiment analysis, discriminative AI models can determine the sentiment expressed in a text, such as classifying a movie review as positive or negative.
+
+The primary goal of discriminative AI is to make accurate predictions or classifications based on the learned patterns and features. These models typically do not generate new data but focus on learning the discriminative characteristics that separate different classes. Discriminative AI has been widely applied in various domains, including healthcare diagnosis, fraud detection, spam filtering, and many more.
+
+Questions:
+1) What is the main focus of discriminative AI and how does it differ from generative AI?
+2) What are some common algorithms or models used in discriminative AI?
+3) Can you provide an example of a real-world application where discriminative AI is utilized?
+
