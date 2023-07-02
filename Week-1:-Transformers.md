@@ -1,3 +1,5 @@
+### Notes:
+
 **Keyword/Concept: Transformers**
 
 Definition: Transformers refer to a deep learning architecture that has revolutionized various fields, particularly natural language processing (NLP). Transformers rely on self-attention mechanisms to capture dependencies and relationships within a sequence, enabling efficient parallel processing and effective modeling of context.
