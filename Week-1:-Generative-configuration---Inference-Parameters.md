@@ -1,3 +1,5 @@
+### Notes:
+
 **Keyword/Concept: Top-k**
 
 Definition: Top-k is a parameter used in generative models, particularly in language generation tasks, that determines the number of most likely candidates to consider at each step. It refers to selecting the top-k highest probability tokens from the model's output distribution as potential next tokens.
